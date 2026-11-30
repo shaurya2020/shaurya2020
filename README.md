@@ -25,6 +25,6 @@
 ![](https://github-contributor-stats.vercel.app/api?username=shaurya2020&limit=5&theme=bear&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=shaurya2020&color=brightgreenlabel=PROFILE+126)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=shaurya2020&color=brightgreenlabel=PROFILE+126)]
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
